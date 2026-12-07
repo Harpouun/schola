@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
+  <title id="t">Schola</title>
+  <desc id="d">Schola: practice built from your own courses.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A140F"/>
+      <stop offset="0.6" stop-color="#0F2219"/>
+      <stop offset="1" stop-color="#0D5F3B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#73CA99" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#73CA99" stop-opacity="0"/>
+    </radialGradient>
+    <!-- star lattice, the Cedar Hall ornament pattern -->
+    <pattern id="lattice" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M28 6 L33 23 L50 28 L33 33 L28 50 L23 33 L6 28 L23 23 Z" fill="none" stroke="#BD7B3B" stroke-width="1" opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="420" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="18" fill="url(#lattice)"/>
+  <rect width="1280" height="420" rx="18" fill="url(#glow)"/>
+
+  <!-- crest -->
+  <g transform="translate(96 92)">
+    <g fill="#BD7B3B">
+      <rect x="-15" y="-15" width="30" height="30" rx="3"/>
+      <rect x="-15" y="-15" width="30" height="30" rx="3" transform="rotate(45)"/>
+    </g>
+    <circle r="6" fill="#0A140F"/>
+  </g>
+  <text x="126" y="103" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="30" font-weight="600" fill="#F0EBE0">Schola</text>
+
+  <text x="80" y="186" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.4" fill="#D9A46E">AI LEARNING · AL AKHAWAYN UNIVERSITY</text>
+  <text x="76" y="256" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="64" fill="#73CA99">Practice built from</text>
+  <text x="76" y="326" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="64" fill="#73CA99">your own courses.</text>
+  <text x="80" y="372" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#F0EBE0" fill-opacity="0.82">Adaptive practice for students. Concept-level insight for instructors.</text>
+
+  <!-- right: a stylised mastery card -->
+  <g transform="translate(860 96)" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="340" height="236" rx="14" fill="#0A140F" fill-opacity="0.72" stroke="#73CA99" stroke-opacity="0.28"/>
+    <text x="24" y="38" font-size="13" font-weight="600" letter-spacing="1.6" fill="#D9A46E">CLASS INSIGHTS · CSC 3324</text>
+    <text x="24" y="72" font-family="Fraunces, Georgia, serif" font-size="22" fill="#F0EBE0">Where the class struggles</text>
+
+    <text x="24" y="112" font-size="14" fill="#F0EBE0" fill-opacity="0.85">Use-case modelling</text>
+    <rect x="24" y="120" width="292" height="8" rx="4" fill="#F0EBE0" fill-opacity="0.08"/>
+    <rect x="24" y="120" width="234" height="8" rx="4" fill="#73CA99"/>
+
+    <text x="24" y="152" font-size="14" fill="#F0EBE0" fill-opacity="0.85">Sequence diagrams</text>
+    <rect x="24" y="160" width="292" height="8" rx="4" fill="#F0EBE0" fill-opacity="0.08"/>
+    <rect x="24" y="160" width="160" height="8" rx="4" fill="#73CA99" fill-opacity="0.75"/>
+
+    <text x="24" y="192" font-size="14" fill="#F0EBE0" fill-opacity="0.85">Design patterns</text>
+    <rect x="24" y="200" width="292" height="8" rx="4" fill="#F0EBE0" fill-opacity="0.08"/>
+    <rect x="24" y="200" width="88" height="8" rx="4" fill="#BD7B3B"/>
+    <text x="316" y="192" font-size="12" font-weight="600" text-anchor="end" fill="#D9A46E">needs review</text>
+  </g>
+</svg>

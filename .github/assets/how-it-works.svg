@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+  <title id="t">How Schola works</title>
+  <desc id="d">1. Instructor uploads course materials. 2. AI drafts questions with citations, the instructor reviews them. 3. Students practise adaptively with approved hints. 4. Instructors see which concepts the class struggles with.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#BD7B3B"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="300" rx="18" fill="#0A140F"/>
+
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- step cards: x = 40, 350, 660, 970 ; width 270 -->
+    <g transform="translate(40 50)">
+      <rect width="270" height="200" rx="14" fill="#11241A" stroke="#73CA99" stroke-opacity="0.3"/>
+      <text x="24" y="58" font-family="Fraunces, Georgia, serif" font-size="44" fill="#73CA99">01</text>
+      <text x="24" y="100" font-family="Fraunces, Georgia, serif" font-size="22" fill="#F0EBE0">Upload materials</text>
+      <text x="24" y="132" font-size="14" fill="#F0EBE0" fill-opacity="0.75">Slides, readings and notes</text>
+      <text x="24" y="154" font-size="14" fill="#F0EBE0" fill-opacity="0.75">the instructor already uses.</text>
+      <text x="24" y="182" font-size="12" font-weight="600" letter-spacing="1.4" fill="#D9A46E">INSTRUCTOR</text>
+    </g>
+    <g transform="translate(350 50)">
+      <rect width="270" height="200" rx="14" fill="#11241A" stroke="#73CA99" stroke-opacity="0.3"/>
+      <text x="24" y="58" font-family="Fraunces, Georgia, serif" font-size="44" fill="#73CA99">02</text>
+      <text x="24" y="100" font-family="Fraunces, Georgia, serif" font-size="22" fill="#F0EBE0">Review AI questions</text>
+      <text x="24" y="132" font-size="14" fill="#F0EBE0" fill-opacity="0.75">Drafts cite their file and slide;</text>
+      <text x="24" y="154" font-size="14" fill="#F0EBE0" fill-opacity="0.75">only approved ones go live.</text>
+      <text x="24" y="182" font-size="12" font-weight="600" letter-spacing="1.4" fill="#D9A46E">AI + INSTRUCTOR</text>
+    </g>
+    <g transform="translate(660 50)">
+      <rect width="270" height="200" rx="14" fill="#11241A" stroke="#73CA99" stroke-opacity="0.3"/>
+      <text x="24" y="58" font-family="Fraunces, Georgia, serif" font-size="44" fill="#73CA99">03</text>
+      <text x="24" y="100" font-family="Fraunces, Georgia, serif" font-size="22" fill="#F0EBE0">Practise adaptively</text>
+      <text x="24" y="132" font-size="14" fill="#F0EBE0" fill-opacity="0.75">Questions target each student's</text>
+      <text x="24" y="154" font-size="14" fill="#F0EBE0" fill-opacity="0.75">weak concepts, with hints.</text>
+      <text x="24" y="182" font-size="12" font-weight="600" letter-spacing="1.4" fill="#D9A46E">STUDENT</text>
+    </g>
+    <g transform="translate(970 50)">
+      <rect width="270" height="200" rx="14" fill="#0D5F3B" stroke="#73CA99" stroke-opacity="0.55"/>
+      <text x="24" y="58" font-family="Fraunces, Georgia, serif" font-size="44" fill="#F0EBE0">04</text>
+      <text x="24" y="100" font-family="Fraunces, Georgia, serif" font-size="22" fill="#F0EBE0">See what to reteach</text>
+      <text x="24" y="132" font-size="14" fill="#F0EBE0" fill-opacity="0.88">Concept-level insight shows</text>
+      <text x="24" y="154" font-size="14" fill="#F0EBE0" fill-opacity="0.88">what the next lecture should fix.</text>
+      <text x="24" y="182" font-size="12" font-weight="600" letter-spacing="1.4" fill="#F3C892">INSTRUCTOR</text>
+    </g>
+  </g>
+
+  <g stroke="#BD7B3B" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="314" y1="150" x2="344" y2="150"/>
+    <line x1="624" y1="150" x2="654" y2="150"/>
+    <line x1="934" y1="150" x2="964" y2="150"/>
+  </g>
+</svg>
